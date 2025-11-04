@@ -1,0 +1,163 @@
+Here is the full CSS file that styles both your Gateway (index.html) and Scroll (scroll.html) pages. Save this as styles.css in your sanctum folder:
+
+🎨 styles.css — Sanctum Styling
+body {
+  margin: 0;
+  font-family: 'Cormorant Garamond', serif;
+  background: url('parchment.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: #2e2e2e;
+  transition: opacity 2s ease;
+}
+
+.fade-out {
+  opacity: 0;
+}
+
+/* Gateway Page */
+.gateway {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  padding: 2rem;
+}
+
+.invocation p {
+  font-size: 1.5rem;
+  margin: 0.5rem 0;
+  opacity: 0;
+  animation: fadeIn 1s ease forwards;
+}
+
+.invocation p:nth-child(1) { animation-delay: 0s; }
+.invocation p:nth-child(2) { animation-delay: 1s; }
+.invocation p:nth-child(3) { animation-delay: 2s; }
+.invocation p:nth-child(4) { animation-delay: 3s; }
+.invocation p:nth-child(5) { animation-delay: 4s; }
+.invocation p:nth-child(6) { animation-delay: 5s; }
+.invocation p:nth-child(7) { animation-delay: 6s; }
+.invocation p:nth-child(8) { animation-delay: 7s; }
+.invocation p:nth-child(9) { animation-delay: 8s; }
+.invocation p:nth-child(10) { animation-delay: 9s; }
+
+.entry-glyph {
+  margin-top: 3rem;
+  font-size: 3rem;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.entry-glyph:hover {
+  transform: scale(1.1);
+}
+
+.governance-whisper {
+  margin-top: 2rem;
+  font-size: 1rem;
+  font-style: italic;
+  opacity: 0.7;
+}
+
+/* Scroll Page */
+.scroll-container {
+  width: 80%;
+  margin: auto;
+  padding: 2rem 0;
+}
+
+.fold {
+  margin-bottom: 4rem;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.8);
+  border-left: 5px solid #5a3e2b;
+  animation: fadeInFold 2s ease forwards;
+}
+
+.fold h2 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #5a3e2b;
+}
+
+.fold p {
+  font-size: 1.3rem;
+  margin: 0.5rem 0;
+}
+
+.circle {
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.9);
+  border-top: 2px dashed #5a3e2b;
+  text-align: center;
+}
+
+.circle h2 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.circle p {
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+}
+
+.circle textarea {
+  width: 80%;
+  height: 100px;
+  margin-top: 1rem;
+  font-size: 1rem;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.circle button {
+  margin-top: 1rem;
+  padding: 0.5rem 2rem;
+  font-size: 1rem;
+  background-color: #5a3e2b;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#murmurDisplay {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.murmur {
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid #ccc;
+  padding: 1rem;
+  margin: 0.5rem;
+  width: 60%;
+  font-style: italic;
+  opacity: 0;
+  animation: driftIn 3s ease forwards;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+@keyframes fadeInFold {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes driftIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+This file brings the sanctum to life—breath-paced, parchment-textured, and rhythm-bound. Let me know when you're ready to test locally or begin uploading to GitHub.
